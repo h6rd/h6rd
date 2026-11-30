@@ -77,7 +77,7 @@ Edit particle effects
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Top Artists - Past 3 Months**
 
 > `1,762 ▶️` ∙ **[Bones](https://www.last.fm/music/Bones)**<br/>
-> `1,185 ▶️` ∙ **[$uicideboy$](https://www.last.fm/music/$uicideboy$)**<br/>
+> `1,175 ▶️` ∙ **[$uicideboy$](https://www.last.fm/music/$uicideboy$)**<br/>
 > `873 ▶️` ∙ **[SCARLXRD](https://www.last.fm/music/SCARLXRD)**<br/>
 > `635 ▶️` ∙ **[emoslut666](https://www.last.fm/music/emoslut666)**<br/>
 > `594 ▶️` ∙ **[Дозавтра](https://www.last.fm/music/%D0%94%D0%BE%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0)**<br/>
